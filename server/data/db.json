@@ -1,0 +1,165 @@
+{
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Grilled Chicken Salad",
+      "ingredients": [
+        "chicken breast",
+        "mixed greens",
+        "tomato",
+        "cucumber",
+        "olive oil",
+        "lemon"
+      ],
+      "instructions": "Grill chicken, chop vegetables, toss with olive oil and lemon juice.",
+      "servings": 2,
+      "prepTime": 25,
+      "category": "lunch"
+    },
+    {
+      "id": 2,
+      "name": "Pasta Primavera",
+      "ingredients": [
+        "penne pasta",
+        "bell pepper",
+        "zucchini",
+        "cherry tomatoes",
+        "garlic",
+        "olive oil",
+        "parmesan"
+      ],
+      "instructions": "Cook pasta. Sauté vegetables with garlic in olive oil. Combine and top with parmesan.",
+      "servings": 4,
+      "prepTime": 30,
+      "category": "dinner"
+    },
+    {
+      "id": 3,
+      "name": "Overnight Oats",
+      "ingredients": [
+        "rolled oats",
+        "milk",
+        "yogurt",
+        "honey",
+        "mixed berries",
+        "chia seeds"
+      ],
+      "instructions": "Mix oats, milk, yogurt, honey, and chia seeds. Refrigerate overnight. Top with berries.",
+      "servings": 1,
+      "prepTime": 5,
+      "category": "breakfast"
+    },
+    {
+      "id": 4,
+      "name": "Lentil Payasam with Jaggery and Coconut Milk",
+      "ingredients": [
+        "Lentil",
+        "jaggery"
+      ],
+      "instructions": "Cook lentil in water. Add jaggery and coconut milk",
+      "servings": 2,
+      "prepTime": 15,
+      "category": "dinner"
+    },
+    {
+      "id": 5,
+      "name": "Pineapple Fried Rice",
+      "ingredients": [
+        "pineapple",
+        "rice",
+        "soy sauce",
+        "green onions",
+        "carrots",
+        "peas"
+      ],
+      "instructions": "Cook rice. Sauté vegetables and pineapple in soy sauce. Combine with rice.",
+      "servings": 2,
+      "prepTime": 5,
+      "category": "dinner"
+    }
+  ],
+  "mealPlans": [
+    {
+      "id": 1,
+      "week": "2026-05-11",
+      "meals": {
+        "Monday": {
+          "breakfast": 3,
+          "lunch": 1,
+          "dinner": 2
+        },
+        "Tuesday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": 5
+        },
+        "Wednesday": {
+          "breakfast": 3,
+          "lunch": null,
+          "dinner": null
+        },
+        "Thursday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Friday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Saturday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Sunday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "week": "2026-05-05",
+      "meals": {
+        "Monday": {
+          "breakfast": 3,
+          "lunch": null,
+          "dinner": null
+        },
+        "Tuesday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Wednesday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Thursday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Friday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Saturday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        },
+        "Sunday": {
+          "breakfast": null,
+          "lunch": null,
+          "dinner": null
+        }
+      }
+    }
+  ]
+}
